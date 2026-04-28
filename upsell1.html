@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Offer — SlimReset Advanced System™</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple:       #6B21A8;
+  --purple-mid:   #7C3AED;
+  --purple-light: #A855F7;
+  --purple-pale:  #F5F0FF;
+  --purple-sand:  #E9D5FF;
+  --text-dark:    #1E0A3C;
+  --text-mid:     #4B2070;
+  --white:        #FFFFFF;
+  --green:        #16A34A;
+  --green-light:  #22C55E;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--purple-pale);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ── TOP BAR ── */
+.topbar {
+  background: var(--purple);
+  text-align: center;
+  padding: .6rem 1rem;
+  font-size: .82rem;
+  color: rgba(255,255,255,.9);
+  letter-spacing: .04em;
+  font-weight: 500;
+}
+.topbar strong { color: #D8B4FE; }
+
+/* ── NAV ── */
+nav {
+  background: var(--text-dark);
+  padding: .9rem 2rem;
+  text-align: center;
+}
+.logo { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: #D8B4FE; }
+.logo span { color: var(--purple-light); font-style: italic; }
+
+/* ── HERO BAND ── */
+.hero-band {
+  background: linear-gradient(135deg, var(--text-dark) 0%, #2D1458 100%);
+  text-align: center;
+  padding: 3rem 1.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero-band::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 100%, rgba(168,85,247,.25), transparent 70%);
+  pointer-events: none;
+}
+.hero-band-content { position: relative; z-index: 1; }
+.upsell-badge {
+  display: inline-block;
+  background: var(--purple-light); color: white;
+  font-size: .7rem; font-weight: 600; letter-spacing: .12em;
+  text-transform: uppercase; padding: .35rem 1.1rem;
+  border-radius: 100px; margin-bottom: 1rem;
+}
+.hero-band h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 900; color: var(--white);
+  line-height: 1.15; margin-bottom: .75rem;
+}
+.hero-band h1 em { color: #D8B4FE; font-style: italic; }
+.hero-band p {
+  font-size: 1rem; color: rgba(255,255,255,.7);
+  font-weight: 300; max-width: 580px;
+  margin: 0 auto; line-height: 1.7;
+}
+
+/* ── MAIN CARD ── */
+.main-wrap { max-width: 680px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+.offer-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 40px rgba(107,33,168,.12);
+  margin-bottom: 1.5rem;
+}
+
+.offer-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; font-weight: 700;
+  color: var(--purple);
+  text-align: center; margin-bottom: .5rem;
+}
+.offer-card .subtitle {
+  font-size: .95rem; color: var(--text-mid);
+  text-align: center; line-height: 1.6;
+  margin-bottom: 2rem; font-weight: 300;
+}
+
+/* Book items */
+.book-list { display: flex; flex-direction: column; gap: 1.1rem; margin-bottom: 2rem; }
+.book-item {
+  display: flex; align-items: flex-start; gap: 1rem;
+  background: var(--purple-pale);
+  border: 1px solid var(--purple-sand);
+  border-radius: 14px; padding: 1.1rem 1.25rem;
+}
+.book-check {
+  width: 28px; height: 28px; flex-shrink: 0;
+  background: var(--purple); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .85rem; color: white; font-weight: 700; margin-top: 1px;
+}
+.book-info strong {
+  display: block; font-size: .98rem;
+  font-weight: 600; color: var(--text-dark); margin-bottom: .25rem;
+}
+.book-info span {
+  font-size: .87rem; color: var(--text-mid);
+  font-weight: 300; line-height: 1.5;
+}
+
+/* Price block */
+.price-block {
+  text-align: center;
+  background: linear-gradient(135deg, var(--text-dark), #2D1458);
+  border-radius: 16px; padding: 1.75rem 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+}
+.price-was {
+  font-size: .9rem; color: rgba(255,255,255,.5);
+  text-decoration: line-through; margin-bottom: .25rem;
+}
+.price-now {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem; font-weight: 900;
+  color: var(--white); line-height: 1;
+  margin-bottom: .35rem;
+}
+.price-now sup { font-size: 1.6rem; vertical-align: super; }
+.price-label {
+  font-size: .8rem; color: rgba(255,255,255,.5);
+  text-transform: uppercase; letter-spacing: .1em;
+}
+
+/* CTA green */
+.cta-green {
+  display: block; width: 100%;
+  background: linear-gradient(135deg, var(--green-light), var(--green));
+  color: white; border: none;
+  padding: 1.2rem 2rem; border-radius: 100px;
+  font-size: 1.15rem; font-weight: 700; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  text-decoration: none; text-align: center;
+  letter-spacing: .02em;
+  box-shadow: 0 6px 24px rgba(34,197,94,.35);
+  transition: transform .15s, box-shadow .15s;
+  animation: pulse-green 2.5s ease-in-out infinite;
+  margin-bottom: 1rem;
+}
+.cta-green:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(34,197,94,.5);
+  animation: none;
+}
+@keyframes pulse-green {
+  0%, 100% { box-shadow: 0 6px 24px rgba(34,197,94,.35); }
+  50%       { box-shadow: 0 8px 32px rgba(34,197,94,.6); }
+}
+
+/* Decline */
+.decline-wrap { text-align: center; }
+.decline-btn {
+  background: none; border: none;
+  color: #aaa; font-size: .82rem;
+  cursor: pointer; font-family: 'DM Sans', sans-serif;
+  text-decoration: underline; text-underline-offset: 3px;
+  padding: .5rem;
+  transition: color .15s;
+}
+.decline-btn:hover { color: #777; }
+
+/* Guarantee */
+.guarantee-row {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--purple-pale);
+  border: 1px solid var(--purple-sand);
+  border-radius: 14px; padding: 1rem 1.25rem;
+  margin-top: 1.5rem;
+}
+.guarantee-row .icon { font-size: 2rem; flex-shrink: 0; }
+.guarantee-row p { font-size: .85rem; color: var(--text-mid); line-height: 1.5; font-weight: 300; }
+.guarantee-row p strong { color: var(--text-dark); font-weight: 600; }
+
+/* Divider */
+.divider { height: 1px; background: var(--purple-sand); margin: 1.5rem 0; }
+
+footer {
+  background: var(--text-dark);
+  padding: 1.5rem; text-align: center;
+  font-size: .78rem; color: rgba(255,255,255,.3);
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">⚡ <strong>Wait!</strong> Your order is not complete — you have a special one-time offer waiting.</div>
+
+<nav><div class="logo">Meta<span>Boost</span> Connection</div></nav>
+
+<!-- HERO BAND -->
+<div class="hero-band">
+  <div class="hero-band-content">
+    <div class="upsell-badge">Exclusive Upgrade — One Time Only</div>
+    <h1>Unlock Your Complete<br><em>Transformation System™</em></h1>
+    <p>You're one step away from a full fat-loss blueprint. Add the SlimReset Advanced System™ to maximize your results — at a special price available only right now.</p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main-wrap">
+  <div class="offer-card">
+
+    <h2>SlimReset Advanced System™</h2>
+    <p class="subtitle">Unlock the complete transformation system designed to take your results to the next level.</p>
+
+    <p style="font-size:.93rem; color:var(--text-mid); margin-bottom:1.25rem; font-weight:400; text-align:center;">Inside the <strong>SlimReset Advanced System™</strong>, you'll get <strong>3 powerful ebooks</strong> that help you go deeper, stay consistent, and achieve long-term fat-loss results:</p>
+
+    <div class="book-list">
+      <div class="book-item">
+        <div class="book-check">✔</div>
+        <div class="book-info">
+          <strong>Craving Control Blueprint™</strong>
+          <span>Take control of emotional eating and eliminate constant cravings</span>
+        </div>
+      </div>
+      <div class="book-item">
+        <div class="book-check">✔</div>
+        <div class="book-info">
+          <strong>Metabolism Boost Guide™</strong>
+          <span>Increase your energy and support your body's natural fat-burning process</span>
+        </div>
+      </div>
+      <div class="book-item">
+        <div class="book-check">✔</div>
+        <div class="book-info">
+          <strong>Flat Belly Habit System™</strong>
+          <span>Build simple daily habits that help reduce belly fat and improve confidence</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="price-block">
+      <div class="price-was">Regular price: $39.87</div>
+      <div class="price-now"><sup>$</sup>29.89</div>
+      <div class="price-label">One-time payment • No subscription</div>
+    </div>
+
+    <a href="https://pay.hotmart.com/L105586265A?off=dwutj7n6&checkoutMode=10" class="cta-green">YES! Add The SlimReset System — $29.89 →</a>
+
+    <div class="guarantee-row">
+      <div class="icon">🛡️</div>
+      <p><strong>60-Day Money-Back Guarantee</strong> — If you're not completely satisfied, you get 100% of your money back. Zero risk.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="decline-wrap">
+      <button class="decline-btn" onclick="window.location.href='upsell2.html'">No thanks, I don't want to maximize my results. Skip this offer.</button>
+    </div>
+
+  </div>
+</div>
+
+<footer>© 2026 MetaBoost Connection. All rights reserved.</footer>
+
+</body>
+</html>
